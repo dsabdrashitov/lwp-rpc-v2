@@ -1,12 +1,10 @@
 # Library settings
-LIB_NAME := lwp_rpc_v_2_0
+LIB_NAME := lwp_rpc_v_2_1
 
 # Paths
 BUILD_DIR := ./build
 LIB_DEST_DIR := $(BUILD_DIR)/lib
-# Folder: build/lib/lwp_rpc_v_2_0/
 MODULE_DIR := $(LIB_DEST_DIR)/$(LIB_NAME)
-# Proxy: build/lib/lwp_rpc_v_2_0.lua
 PROXY_FILE := $(LIB_DEST_DIR)/$(LIB_NAME).lua
 
 # Dependencies

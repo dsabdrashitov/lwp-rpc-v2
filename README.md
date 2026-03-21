@@ -19,7 +19,7 @@ The library requires the following components (included in the distribution):
 
 ## Installation
 
-1. Copy the `lwp_rpc_v_2_0` folder and proxy file `lwp_rpc_v_2_0.lua` to your project directory
+1. Copy the `lwp_rpc_v_2_1` folder and proxy file `lwp_rpc_v_2_1.lua` to your project directory
 2. Ensure dependencies (`lua_win_pipe_v_2_1_lua54_win64` and `lwp_serialization_v_2_4`) are located nearby
 
 ## Quick Start
@@ -29,7 +29,7 @@ The library requires the following components (included in the distribution):
 ~~~lua
 -- server.lua
 package.path = "./?.lua;./?/init.lua;" .. package.path
-local rpc = require("lwp_rpc_v_2_0")
+local rpc = require("lwp_rpc_v_2_1")
 
 local function handler(request)
     print("Server received:", request)
@@ -47,7 +47,7 @@ server:close()
 ~~~lua
 -- client.lua
 package.path = "./?.lua;./?/init.lua;" .. package.path
-local rpc = require("lwp_rpc_v_2_0")
+local rpc = require("lwp_rpc_v_2_1")
 
 local client = rpc.PipeClient:new("myapp")
 local result = client:root_call("Hello, server!")
@@ -120,8 +120,8 @@ make all  # creates library in build/lib/
 ~~~
 
 Build structure:
-- `build/lib/lwp_rpc_v_2_0.lua` - proxy file
-- `build/lib/lwp_rpc_v_2_0/` - library modules
+- `build/lib/lwp_rpc_v_2_1.lua` - proxy file
+- `build/lib/lwp_rpc_v_2_1/` - library modules
 - `build/lib/lib.zip` - distribution archive
 
 ## Development Note

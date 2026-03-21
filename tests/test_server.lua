@@ -3,7 +3,7 @@
 -- Add build/lib to package.path for Lua modules
 package.path = "./build/lib/?.lua;./build/lib/?/init.lua;" .. package.path
 
-local rpc = require("lwp_rpc_v_2_0")
+local rpc = require("lwp_rpc_v_2_1")
 
 -- Test root function with various handlers
 local function root_handler(msg)

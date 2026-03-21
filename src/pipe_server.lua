@@ -80,7 +80,7 @@ function PipeServer:run()
             local err_str = tostring(err)
             
             -- Check for normal client disconnect (ERROR_BROKEN_PIPE = 109)
-            if err_str:find("%[109%]", 1, true) then
+            if err_str:find("[109]", 1, true) then
                 -- Normal client disconnect, exit gracefully
                 break
             end
