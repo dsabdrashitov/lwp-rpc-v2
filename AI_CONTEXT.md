@@ -4,7 +4,7 @@
 A synchronous RPC library for Lua 5.4 on Windows using Named Pipes. Supports recursive calls (nested RPC while waiting for response) and automatic object proxying.
 
 ## Core Dependencies
-- **Transport**: `lua_win_pipe_v_2_1` (Windows Named Pipes, synchronous, byte mode)
+- **Transport**: `lua_win_pipe_v_2_2` (Windows Named Pipes, synchronous, byte mode)
 - **Serialization**: `lwp_serialization_v_2_4` (binary protocol with cyclic refs support)
 
 ## Architecture (3-layer)

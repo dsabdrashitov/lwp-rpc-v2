@@ -5,7 +5,7 @@ local Server = require(module_path .. "server")
 local PipeConnection = require(module_path .. "pipe_connection")
 local PipeNames = require(module_path .. "pipe_names")
 local lwps = require("lwp_serialization_v_2_4")
-local lwp = require("lua_win_pipe_v_2_1_lua54_win64")
+local lwp = require("lua_win_pipe_v_2_2_lua54_win64")
 
 PipeServer.__index = PipeServer
 

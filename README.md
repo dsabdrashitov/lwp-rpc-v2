@@ -14,13 +14,13 @@ A synchronous RPC library for Lua 5.4 on Windows with support for recursive call
 ## Dependencies
 
 The library requires the following components (included in the distribution):
-- `lua_win_pipe_v_2_1_lua54_win64` - transport layer
+- `lua_win_pipe_v_2_2_lua54_win64` - transport layer
 - `lwp_serialization_v_2_4` - serialization
 
 ## Installation
 
 1. Copy the `lwp_rpc_v_2_1` folder and proxy file `lwp_rpc_v_2_1.lua` to your project directory
-2. Ensure dependencies (`lua_win_pipe_v_2_1_lua54_win64` and `lwp_serialization_v_2_4`) are located nearby
+2. Ensure dependencies (`lua_win_pipe_v_2_2_lua54_win64` and `lwp_serialization_v_2_4`) are located nearby
 
 ## Quick Start
 

@@ -4,7 +4,7 @@ local module_path = (...):match("(.-)[^%.]+$")
 local Client = require(module_path .. "client")
 local PipeConnection = require(module_path .. "pipe_connection")
 local PipeNames = require(module_path .. "pipe_names")
-local lwp = require("lua_win_pipe_v_2_1_lua54_win64")
+local lwp = require("lua_win_pipe_v_2_2_lua54_win64")
 
 PipeClient.__index = PipeClient
 
